@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marketing Ristoranti Vicenza | Più Clienti, Più Prenotazioni</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; margin:0; }
+    .hero-gradient { background: linear-gradient(135deg,#FF751F,#FF3131); }
+    .card-shadow { box-shadow: 0 12px 30px rgba(0,0,0,0.15); }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="text-gray-900">
+
+<header class="fixed w-full top-0 z-40 bg-white/90 backdrop-blur-md">
+  <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between">
+    <a href="#" class="font-black text-xl text-primary">Comunicazione <span class="text-accent">Bold</span></a>
+    <nav class="hidden md:flex gap-6 items-center">
+      <a href="#pacchetti" class="text-sm font-semibold hover:underline">Pacchetti</a>
+      <a href="#benefici" class="text-sm font-semibold hover:underline">Benefici</a>
+      <a href="#portfolio" class="text-sm font-semibold hover:underline">Portfolio</a>
+      <a href="#contatti" class="bg-orange-500 text-white px-4 py-2 rounded-full font-bold hover:opacity-95">Prenota call</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-gradient min-h-[80vh] flex items-center justify-center text-white relative pt-20">
+  <div class="text-center max-w-3xl mx-auto px-6">
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-4">Riempi il Tuo Locale Ogni Sera — Noi Facciamo il Restante.</h1>
+    <p class="text-lg md:text-xl mb-8">Marketing locale su misura per ristoranti, bar e beverage in provincia di Vicenza.</p>
+    <a href="#pacchetti" class="bg-white text-orange-500 px-8 py-3 rounded-full font-bold text-lg">Scopri i Pacchetti</a>
+  </div>
+</section>
+
+<section id="pacchetti" class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10">Scegli il Pacchetto</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl card-shadow text-center">
+        <h3 class="text-2xl font-bold mb-2">BLACK</h3>
+        <p class="text-sm mb-3">Piano Essenziale</p>
+        <div class="text-3xl font-extrabold text-orange-500 mb-2">€497/mese</div>
+        <ul class="text-sm space-y-1 mb-4">
+          <li>12 post social al mese</li>
+          <li>Gestione Facebook/Instagram</li>
+          <li>1 shooting foto mensile</li>
+        </ul>
+        <a href="#contatti" class="block bg-orange-500 text-white py-3 rounded-full font-bold">Scegli BLACK</a>
+      </div>
+      <div class="bg-white p-6 rounded-xl card-shadow text-center">
+        <h3 class="text-2xl font-bold mb-2">SILVER</h3>
+        <p class="text-sm mb-3">Piano Crescita</p>
+        <div class="text-3xl font-extrabold text-orange-500 mb-2">€897/mese</div>
+        <ul class="text-sm space-y-1 mb-4">
+          <li>20 post social</li>
+          <li>2 shooting foto/video</li>
+          <li>Meta Ads incluso</li>
+        </ul>
+        <a href="#contatti" class="block bg-orange-500 text-white py-3 rounded-full font-bold">Scegli SILVER</a>
+      </div>
+      <div class="bg-white p-6 rounded-xl card-shadow text-center">
+        <h3 class="text-2xl font-bold mb-2">GOLD</h3>
+        <p class="text-sm mb-3">Piano Premium</p>
+        <div class="text-3xl font-extrabold text-orange-500 mb-2">€1.497/mese</div>
+        <ul class="text-sm space-y-1 mb-4">
+          <li>30 post social</li>
+          <li>4 shooting mensili</li>
+          <li>Meta + Google Ads incluso</li>
+        </ul>
+        <a href="#contatti" class="block bg-orange-500 text-white py-3 rounded-full font-bold">Scegli GOLD</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti" class="py-16 bg-white">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Parliamone — Prima Consulenza Gratuita</h2>
+    <form class="grid gap-4" onsubmit="alert('Grazie! La richiesta è stata inviata'); return false;">
+      <input type="text" placeholder="Nome locale / Referente" class="border p-2 rounded-md" required />
+      <input type="email" placeholder="Email" class="border p-2 rounded-md" required />
+      <input type="tel" placeholder="Telefono" class="border p-2 rounded-md" />
+      <textarea placeholder="Breve descrizione / Obiettivo" class="border p-2 rounded-md"></textarea>
+      <button type="submit" class="bg-orange-500 text-white py-3 rounded-full font-bold">Richiedi Consulenza</button>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-white py-8 text-center">
+  © <span id="year"></span> Comunicazione Bold — Tutti i diritti riservati
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
